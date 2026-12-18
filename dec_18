@@ -1,0 +1,94 @@
+
+class Solution {
+public:
+    using ll = long long;
+    struct Line {
+        ll m, b;
+
+        ll eval(ll x) {
+            return m * x + b;
+        }
+    };
+    struct CHT {
+        deque<Line> dq;
+
+        void add(ll m, ll b) {
+            Line nw = {m, b};
+
+            while (dq.size() >= 2) {
+                Line l1 = dq[dq.size() - 2];
+                Line l2 = dq.back();
+
+                __int128 left =
+                    (__int128)(l2.b - l1.b) * (l2.m - nw.m);
+
+                __int128 right =
+                    (__int128)(nw.b - l2.b) * (l1.m - l2.m);
+
+                if (left >= right)
+                    dq.pop_back();
+                else
+                    break;
+            }
+
+            dq.push_back(nw);
+        }
+
+        ll query(ll x) {
+            while (dq.size() >= 2 &&
+                   dq[1].eval(x) <= dq[0].eval(x)) {
+                dq.pop_front();
+            }
+
+            return dq.front().eval(x);
+        }
+    };
+
+    long long minimumCost(vector<int>& nums,
+                          vector<int>& cost, int k) {
+
+        int n = nums.size();
+
+        vector<ll> P(n + 1, 0), S(n + 1, 0);
+
+        for (int i = 0; i < n; i++) {
+            P[i + 1] = P[i] + nums[i];
+            S[i + 1] = S[i] + cost[i];
+        }
+
+        const ll INF = LLONG_MAX / 4;
+
+        vector<ll> prev(n + 1, INF);
+        vector<ll> curr(n + 1, INF);
+
+        prev[0] = 0;
+
+        ll ans = INF;
+
+        for (int m = 1; m <= n; m++) {
+
+            fill(curr.begin(), curr.end(), INF);
+
+            CHT cht;
+
+            for (int i = m; i <= n; i++) {
+
+                int j = i - 1;
+
+                if (prev[j] != INF) {
+                    cht.add(-S[j], prev[j]);
+                }
+
+                ll x = P[i] + 1LL * k * m;
+
+                curr[i] = x * S[i] + cht.query(x);
+            }
+
+            ans = min(ans, curr[n]);
+
+            prev.swap(curr);
+        }
+
+        return ans;
+    }
+};
