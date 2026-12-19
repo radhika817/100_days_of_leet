@@ -71,7 +71,18 @@ This repository will document my daily progress, coding practice, key learnings,
   - 2] hasDuplicate (Contains Duplicate)
   - 3] isAnagram (Valid Anagram)
 
-*I'll update this list daily as I make progress.*
+- Day 17 - Practiced 2D parity error detection
+  - 1] `2D Parity Check` in C
+
+### Additional Practice
+
+- December 18 - Studied dynamic programming with Convex Hull Trick
+  - 1] minimumCost
+
+- December 19 - Practiced prefix construction and string matching
+  - 1] isPrefixString
+
+*I'll update this list as I make progress.*
 
 ## 📚 What I'll Be Working On
 
@@ -88,7 +99,8 @@ This repository will document my daily progress, coding practice, key learnings,
 - **Challenge:** 100 Days of Code
 - **Start Date:** October 19, 2026
 - **End Date:** January 17, 2027
-- **Days Completed:** 16/100
+- **Days Completed:** 17/100
+- **Last Updated:** December 19, 2026
 - **Current Status:** In Progress 🚀
 
 ## 💡 My Commitment
