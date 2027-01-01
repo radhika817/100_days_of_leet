@@ -85,6 +85,10 @@ This repository will document my daily progress, coding practice, key learnings,
 - December 20 - Practiced dynamic programming for coin combinations
   - 1] change (LeetCode 518: Coin Change II)
 
+- January 1 - Practiced binary search and conditional logic
+  - 1] firstBadVersion (LeetCode 278: First Bad Version)
+  - 2] trafficSignal
+
 *I'll update this list as I make progress.*
 
 ## 📚 What I'll Be Working On
@@ -102,8 +106,8 @@ This repository will document my daily progress, coding practice, key learnings,
 - **Challenge:** 100 Days of Code
 - **Start Date:** October 19, 2026
 - **End Date:** January 17, 2027
-- **Days Completed:** 20/100
-- **Last Updated:** December 20, 2026
+- **Days Completed:** 21/100
+- **Last Updated:** January 1, 2027
 - **Current Status:** In Progress 🚀
 
 ## 💡 My Commitment

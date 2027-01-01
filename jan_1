@@ -1,3 +1,7 @@
+// Problem: First Bad Version
+// Description: Given an ordered sequence of versions, find the first bad version.
+// Approach: Use binary search. If the middle version is bad, move the upper bound to
+// the middle; otherwise, move the lower bound after the middle.
 class Solution {
 public:
     int firstBadVersion(int n) {
@@ -19,6 +23,10 @@ public:
     
 };
 
+// Problem: Traffic Signal
+// Description: Return the signal name for a given timer value.
+// Approach: Check exact timer boundaries and the valid red-signal range. Return
+// "Invalid" when the timer does not match a supported signal state.
 class Solution {
 public:
     string trafficSignal(int timer) {
